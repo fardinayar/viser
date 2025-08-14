@@ -1,0 +1,12 @@
+{
+  "frames": [
+    { "name": "f0", "translation": [0.0, 0.0, 0.0], "ypr_deg": [0.0, 0.0, 0.0] },
+    { "name": "f1", "translation": [5.0, 0.0, 0.0], "ypr_deg": [0.0, 0.0, 0.0] }
+  ],
+  "sensors": [
+    { "name": "cam_front", "kind": "camera", "translation": [1.2, 0.0, 1.2], "ypr_deg": [0.0, -90.0, 0.0] },
+    { "name": "cam_right", "kind": "camera", "translation": [0.1, -0.5, 1.2], "ypr_deg": [0.0, 0.0, -90.0] },
+    { "name": "lidar_roof", "kind": "lidar", "translation": [0.0, 0.0, 1.8], "ypr_deg": [0.0, 0.0, 0.0] }
+  ]
+}
+
